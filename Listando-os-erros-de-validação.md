@@ -1,1 +1,1 @@
-O validator trabalha com as collections do easyframework, portanto, não retornamos arrays, retornamos uma coleção de objetos, onde estarão contidos todos os erros gerados pelo processo de validação.
+O validator trabalha com as collections do easyframework, portanto, não retornamos arrays, retornamos uma coleção de objetos, onde estarão contidos todos os erros gerados pelo processo de validação, caso queira saber mais cobre coleções, veja em [easyframework/collections](https://github.com/italolelis/collections).
