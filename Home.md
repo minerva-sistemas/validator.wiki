@@ -8,4 +8,5 @@ Seja bem-vindo, essa é a documentação do validator. Você irá aprender sobre
 * [[Validator\Rules\MinLength]]
 * [[Validator\Rules\Email]]
 * [[Validator\Rules\DateFormat]]
+* [[Validator\Rules\MaxLength]]
 
