@@ -17,3 +17,15 @@ $validator->execute();
 ```
 
 Ao chamar o método `Validator::execute()`, todos os erros de validação serão enumerados, criando assim uma lista de objetos do tipo [ValidationException](https://github.com/minerva-sistemas/validator/blob/master/src/Validator/Exception/ValidationException.php), que podera ser acessada através do método `Validator::getErrors()`.
+
+```php
+// Verifica se o número de erros gerados é maior que zero
+if($validator->getErrors()->count() > 0){
+   // Exibe todos os erros
+   $validator->getErrors()->map(function(ValidationException $error){
+      echo $error->getMessage();           // mensagem de erro
+      echo $error->getField()->getName();  // nome do input com erro
+      echo $error->getField()->getValue(); // valor do input que apresenta erro
+   });
+}
+```
