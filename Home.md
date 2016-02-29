@@ -1,0 +1,1 @@
+Seja bem-vindo, essa é a documentação do validator.
