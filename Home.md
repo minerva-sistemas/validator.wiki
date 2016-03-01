@@ -7,7 +7,15 @@ Seja bem-vindo, essa é a documentação do validator. Você irá aprender sobre
 ## Validações
 * [[Validator\Rules\MinLength]]
 * [[Validator\Rules\Email]]
+* [[Validator\Rules\Cpf]]
 * [[Validator\Rules\DateFormat]]
 * [[Validator\Rules\MaxLength]]
 * [[Validator\Rules\WhiteList]]
+* [[Validator\Rules\Boolean]]
+* [[Validator\Rules\Float]]
+* [[Validator\Rules\Int]]
+* [[Validator\Rules\IP]]
+* [[Validator\Rules\NoNumber]]
+* [[Validator\Rules\Numeric]]
+* [[Validator\Rules\URL]]
 
