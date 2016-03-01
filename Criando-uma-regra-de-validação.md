@@ -1,4 +1,4 @@
-Para criar uma interface basta implementar a [RuleInterface](https://github.com/minerva-sistemas/validator/blob/master/src/Validator/Rules/RuleInterface.php). No exemplo abaixo vou criar uma regra de validação que não permite números maiores que o especificado, acompanhe.
+Para criar uma interface basta implementar a [RuleInterface](https://github.com/minerva-sistemas/validator/blob/master/src/Validator/Rules/RuleInterface.php).No exemplo abaixo vou criar uma regra de validação que não permite números maiores que o especificado, acompanhe.
 
 ```php
 <?php
@@ -30,7 +30,7 @@ class NotGreaterThan implements RuleInterface
     */
     public function getData()
     {
-        return $this->data;
+        return (float)$this->data;
     }
 
     /**
@@ -52,3 +52,20 @@ class NotGreaterThan implements RuleInterface
        }
     }
 }
+```
+
+Agora vamos utilizar essa regra criada em nossa validação:
+
+```php
+
+$validator = new Validator();
+
+$validator->getValidations()->add(function(Validation $v){
+   $v->setLabel(new Label('idade', '15'));
+   $v->getRules()->add(new NotGreaterThan(10));
+});
+
+$validator->execute();
+$validator->getErrors();
+
+```
