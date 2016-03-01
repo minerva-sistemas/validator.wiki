@@ -1,0 +1,1 @@
+Para criar uma interface basta implementar a [RuleInterface](https://github.com/minerva-sistemas/validator/blob/master/src/Validator/Rules/RuleInterface.php).
