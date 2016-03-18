@@ -2,7 +2,7 @@ Essa validação tem como objetivo verificar se um arquivo contém um [MimeType]
 
 ```php
 // Simulamos um arquivo setado na variável global $_FILES
-$_FILES['imagem'] =
+$_FILES['file'] =
          [
              'name' => 'arquivo.jpg',
              'type' => 'jpg',
@@ -12,7 +12,7 @@ $_FILES['imagem'] =
 // Chamando a validação desejada
 $validator->getValidations()->add(function(Validation $v)
 {
-   $v->setField(new Field('imagem', '$_FILE['imagem']'));
+   $v->setField(new Field('imagem', '$_FILE['file']'));
    $v->getRules()->add(new MimeTypes(['audio/midi']));
 });
 
